@@ -6,8 +6,10 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "THECATEMPIRE-PkZs.aternos.me
+
+",
+    "port": 17285,
     "version": "",
     "try-creative": false
   },
@@ -31,8 +33,8 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
+        "xander is the goat",
+        "Subscribe to xander!",
         "I like to play Minecraft!"
       ]
     },
